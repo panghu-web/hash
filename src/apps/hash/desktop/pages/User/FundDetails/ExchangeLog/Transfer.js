@@ -1,0 +1,422 @@
+import React from 'react'
+import {
+  CenterFlex,
+  StartFlex,
+  BetweenFlex,
+  Text,
+  Button,
+  Flex
+} from 'components/El'
+import { CURRENCY_UNIT } from 'enum'
+import { copyTextToClipboard, formatTime, formatExcItem } from 'utils'
+import { fetchExchangeTransferLogs } from 'slices/withdrawal'
+import { ListLoading } from 'components/Loading'
+import { NoData, desktopTimeOptions } from 'components/Filter'
+import { useSelector } from 'react-redux'
+import CurrencyIcon from 'components/CurrencyIcon'
+import useFetchList from 'hooks/useFetchList'
+import { Select, DatePicker, Radio, Pagination } from 'antd'
+import IconFont from 'components/IconFont2'
+import moment from 'moment'
+import { Toast } from 'antd-mobile'
+import { useLocation } from '@reach/router'
+import { parse } from 'query-string'
+
+const { RangePicker } = DatePicker
+const { Option } = Select
+
+const statusMap = {
+  '0': '待兑换',
+  '1': '兑换成功',
+  '2': '兑换失败',
+  '3': '拒绝兑换',
+  '4': '退回本金',
+  '5': '自动兑换中',
+  '6': '退回失败'
+}
+const statusColorMap = {
+  '0': '#ef9d23',
+  '1': '#24b3a2',
+  '2': '#ff3636',
+  '3': '#ff3636',
+  '4': 'active',
+  '5': '#ef9d23',
+  '6': '#ff3636'
+}
+
+const typeMap = {
+  0: 'USDT >> TRX',
+  1: 'TRX >> USDT'
+}
+
+const typeArr = Object.keys(typeMap)
+//类型
+const statusList = [
+  {
+    label: '全部方式',
+    value: null
+  },
+  ...typeArr.map(k => ({
+    label: typeMap[k],
+    value: k
+  }))
+]
+
+const columns = [
+  {
+    label: '注单编号',
+    width: '9%',
+    render: ({ item }) => {
+      return (
+        <CenterFlex
+          onClick={() => {
+            copyTextToClipboard(item?.id)
+            Toast.success('复制成功', 1)
+          }}
+          style={{
+            cursor: 'pointer'
+          }}
+        >
+          <Text color="#575e71" fontSize="12px" mr="6px">
+            {item?.id}
+          </Text>
+          <IconFont
+            className={'icon-copy1'}
+            color="active"
+            style={{ fontSize: '12px' }}
+          />
+        </CenterFlex>
+      )
+    }
+  },
+  {
+    label: '兑换类型',
+    width: '9%',
+    render: ({ item }) => {
+      return (
+        <Text color="#575e71" fontSize="12px">
+          余额兑换
+        </Text>
+      )
+    }
+  },
+  {
+    label: '兑换方式',
+    width: '16%',
+    render: ({ item }) => {
+      const type = typeMap[item.type]
+      const arr = type?.split?.(' >> ')
+      return (
+        <CenterFlex>
+          <CurrencyIcon type={arr?.[0]} />
+          <StartFlex color="#575e71" fontSize="12px" width="40px" ml="4px">
+            {arr?.[0]}
+          </StartFlex>
+          <Text color="active" fontSize="12px" mr="4px">
+            {'>>'}
+          </Text>
+          <CurrencyIcon type={arr?.[1]} />
+          <StartFlex color="#575e71" fontSize="12px" width="40px" ml="4px">
+            {arr?.[1]}
+          </StartFlex>
+        </CenterFlex>
+      )
+    }
+  },
+  {
+    label: '汇率',
+    width: '16%',
+    render: ({ item }) => {
+      const { from_currency, exchange_rate, to_currency } = formatExcItem(
+        item,
+        'balance'
+      )
+      return (
+        <Text fontSize="12px" color="active">
+          1 {CURRENCY_UNIT[from_currency]} ≈ {exchange_rate}
+          {CURRENCY_UNIT[to_currency]}
+        </Text>
+      )
+    }
+  },
+  {
+    label: '兑换额度',
+    width: '10%',
+    render: ({ item }) => {
+      return (
+        <CenterFlex>
+          <CurrencyIcon type={item?.currency} />
+          <StartFlex color="#575e71" fontSize="12px" width="auto" ml="4px">
+            {item?.amount}
+          </StartFlex>
+        </CenterFlex>
+      )
+    }
+  },
+  {
+    label: '到账状态',
+    width: '10%',
+    render: ({ item }) => {
+      const { status } = formatExcItem(item, 'balance')
+      return (
+        <Text fontSize="12px" color={statusColorMap[status]}>
+          {statusMap[status]}
+        </Text>
+      )
+    }
+  },
+  {
+    label: '到账额度',
+    width: '15%',
+    render: ({ item }) => {
+      const { to_currency, to_amount } = formatExcItem(item, 'balance')
+      return (
+        <CenterFlex width="auto">
+          <CurrencyIcon type={to_currency} width="14px" height="auto" />
+          <Text fontSize="12px" color={'active'} ml="5px">
+            {to_amount}
+          </Text>
+        </CenterFlex>
+      )
+    }
+  },
+  {
+    label: '时间',
+    width: '15%',
+    render: ({ item }) => {
+      return (
+        <CenterFlex flexDirection="column">
+          <Text color="#575e71" fontSize="12px">
+            {formatTime(item?.created, 'YYYY-MM-DD')}
+          </Text>
+          <Text color="#575e71" fontSize="12px">
+            {formatTime(item?.created, 'HH:mm:ss')}
+          </Text>
+        </CenterFlex>
+      )
+    }
+  }
+]
+
+const ResultItem = ({ item, index }) => {
+  return (
+    <BetweenFlex
+      height="40px"
+      onClick={e => {
+        // navigate('/user/recharge_details', { state: { item } })
+      }}
+    >
+      {columns.map((s, i) => {
+        const { width, field, render } = s
+        return (
+          <CenterFlex key={i} width={width}>
+            {render ? (
+              render({
+                item,
+                index,
+                option: s
+              })
+            ) : (
+              <Text
+                color="#6476a0"
+                fontSize="13px"
+                lineHeight="20px"
+                textAlign="center"
+                style={{ wordBreak: 'break-all' }}
+              >
+                {item[field]}
+              </Text>
+            )}
+          </CenterFlex>
+        )
+      })}
+    </BetweenFlex>
+  )
+}
+const Filter = ({
+  filters,
+  setFilterValue,
+  resetFilters,
+  fetchData,
+  ...props
+}) => {
+  return (
+    <StartFlex flexDirection="column" height="auto">
+      <BetweenFlex height="auto">
+        <StartFlex width="auto">
+          <Text color="#575e71" fontSize="13px" width="60px">
+            兑换方式
+          </Text>
+          <Select
+            value={filters.currency || null}
+            style={{ width: 160 }}
+            onChange={v => {
+              setFilterValue('currency', v)
+            }}
+          >
+            {statusList.map((s, i) => {
+              return (
+                <Option value={s.value} key={i}>
+                  {s.label}
+                </Option>
+              )
+            })}
+          </Select>
+        </StartFlex>
+      </BetweenFlex>
+      <BetweenFlex height="auto" mt="5px">
+        <StartFlex width="auto">
+          <Text color="#575e71" fontSize="13px" width="60px">
+            选择日期
+          </Text>
+          <RangePicker
+            onChange={(date, dateString) => {
+              setFilterValue('created_dr', dateString?.join('~'))
+            }}
+            style={{
+              width: 220
+            }}
+            allowClear={false}
+            suffixIcon={<></>}
+            // locale={locale}
+            value={filters?.created_dr
+              ?.split('~')
+              .map(s => moment(s, 'YYYY-MM-DD'))}
+            format={'YYYY-MM-DD'}
+          />
+          <Radio.Group
+            value={filters?.created_dr}
+            style={{
+              marginLeft: '15px'
+            }}
+            onChange={e => {
+              setFilterValue('created_dr', e.target.value)
+            }}
+          >
+            {desktopTimeOptions.map((s, i) => {
+              return (
+                <Radio.Button value={s.value} key={i}>
+                  {s.label}
+                </Radio.Button>
+              )
+            })}
+          </Radio.Group>
+        </StartFlex>
+        <StartFlex width="auto">
+          <Button
+            height="36px"
+            width="100px"
+            borderRadius="8px"
+            bg="active"
+            style={{ cursor: 'pointer' }}
+            onClick={() => {
+              fetchData()
+            }}
+          >
+            <Text color="#fff" fontSize="14px">
+              查询
+            </Text>
+          </Button>
+          <Button
+            height="36px"
+            width="100px"
+            borderRadius="8px"
+            ml="15px"
+            bg="transparent"
+            border="1px solid #4080FF"
+            style={{ cursor: 'pointer' }}
+            onClick={() => {
+              resetFilters()
+            }}
+          >
+            <Text color="active" fontSize="14px">
+              重置
+            </Text>
+          </Button>
+        </StartFlex>
+      </BetweenFlex>
+    </StartFlex>
+  )
+}
+
+const Result = ({ res }) => {
+  const { data = [] } = res
+  return (
+    <>
+      {data.map((s, i) => (
+        <ResultItem key={i} item={s} index={i} />
+      ))}
+    </>
+  )
+}
+
+const Transfer = () => {
+  const location = useLocation()
+  const { currency } = parse(location.search)
+  const { address } = useSelector(state => state.user)
+  const state = useFetchList({
+    action: fetchExchangeTransferLogs,
+    initialFilters: {
+      created_dr: desktopTimeOptions[0]?.value,
+      page: 1,
+      limit: 10,
+      ...(currency !== undefined ? { currency } : {}),
+      ...(address ? { address } : {})
+    }
+  })
+  const { list, loading, total, filters, setFilterValue } = state
+  function onShowSizeChange(current, pageSize) {
+    setFilterValue('limit', pageSize)
+  }
+  function onChange(page, pageSize) {
+    setFilterValue('page', page)
+  }
+  return (
+    <StartFlex flexDirection="column" padding="10px" height="auto">
+      <Filter {...state} />
+      <Flex
+        flexDirection="column"
+        border="1px solid #e7ebf9"
+        minHeight="442px"
+        mb="10px"
+        mt="10px"
+        borderRadius="8px"
+        style={{
+          background:
+            'repeating-linear-gradient(0deg,#fff 0, #fff 40px, #f6f9fe 40px, #f6f9fe 80px)'
+        }}
+      >
+        <BetweenFlex height="40px">
+          {columns.map((s, i) => {
+            return (
+              <CenterFlex
+                key={i}
+                width={s.width}
+                color="#6476a0"
+                fontSize="14px"
+                lineHeight="40px"
+              >
+                {s.label}
+              </CenterFlex>
+            )
+          })}
+        </BetweenFlex>
+        <Result res={{ data: list }} />
+        {list.length === 0 && !loading && <NoData />}
+        {loading && <ListLoading relativeParent="absolute" />}
+      </Flex>
+
+      {total > filters.limit && (
+        <Pagination
+          showSizeChanger
+          onShowSizeChange={onShowSizeChange}
+          onChange={onChange}
+          current={filters.page}
+          total={total}
+          pageSize={filters.limit}
+        />
+      )}
+    </StartFlex>
+  )
+}
+export default Transfer

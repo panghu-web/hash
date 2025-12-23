@@ -1,0 +1,640 @@
+{
+  "wallet": [
+    {
+      "live": false,
+      "platform": "AGIN",
+      "name": "AG/XIN/YOPLAY",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "LMG",
+      "name": "LMG",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "HG",
+      "name": "皇冠体育",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "HGP",
+      "name": "HG真人",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "CG",
+      "name": "CG真人",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "BG",
+      "name": "BG",
+      "balance": "0",
+      "game": "live"
+    },
+    {
+      "live": false,
+      "platform": "MG",
+      "name": "MG",
+      "balance": "0",
+      "game": "1930"
+    },
+    {
+      "live": false,
+      "platform": "BBN",
+      "name": "BBIN",
+      "balance": "0",
+      "game": "60"
+    },
+    {
+      "live": false,
+      "platform": "OGP",
+      "name": "OG真人",
+      "balance": "0",
+      "game": "ogplus"
+    },
+    {
+      "live": false,
+      "platform": "OG",
+      "name": "OG真人",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "OBG",
+      "name": "OB真人",
+      "balance": "0",
+      "game": "live"
+    },
+    {
+      "live": false,
+      "platform": "BBIN",
+      "name": "BBIN",
+      "balance": "0",
+      "game": "live"
+    },
+    {
+      "live": false,
+      "platform": "LC",
+      "name": "龙城棋牌",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "KY",
+      "name": "开元棋牌",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "LY",
+      "name": "乐游棋牌",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "DT",
+      "name": "大唐棋牌",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "VR",
+      "name": "VR彩票",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "GFC",
+      "name": "IG",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "PG",
+      "name": "PG电子",
+      "balance": "0",
+      "game": "lobby"
+    },
+    {
+      "live": false,
+      "platform": "PTP",
+      "name": "PTP电子",
+      "balance": "0",
+      "game": "zcjb"
+    },
+    {
+      "live": false,
+      "platform": "CQ",
+      "name": "CQ9",
+      "balance": "0",
+      "game": "slot"
+    },
+    {
+      "live": false,
+      "platform": "TTG",
+      "name": "TTG电子",
+      "balance": "0",
+      "game": "slot"
+    },
+    {
+      "live": false,
+      "platform": "JDB",
+      "name": "JDB电子",
+      "balance": "0",
+      "game": "slot"
+    },
+    {
+      "live": false,
+      "platform": "SABAH",
+      "name": "沙巴体育",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "SB",
+      "name": "沙巴体育",
+      "balance": "0",
+      "game": "sport"
+    },
+    {
+      "live": false,
+      "platform": "CR",
+      "name": "皇冠体育",
+      "balance": "0",
+      "game": "sport"
+    },
+    {
+      "live": false,
+      "platform": "IM",
+      "name": "IM体育/牛竞技",
+      "balance": "0",
+      "game": "Esportsbull"
+    },
+    {
+      "live": false,
+      "platform": "OBSport",
+      "name": "OB体育",
+      "balance": "0",
+      "game": "sport"
+    },
+    {
+      "live": false,
+      "platform": "FY",
+      "name": "泛亚电竞",
+      "balance": "0",
+      "game": "0"
+    },
+    {
+      "live": false,
+      "platform": "LH",
+      "name": "雷火电竞",
+      "balance": "0",
+      "game": "esport"
+    }
+  ],
+  "hall": {
+    "AG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "AG"
+    },
+    "AGIN": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "AGIN"
+    },
+    "BBIN": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBIN",
+      "platform": "BBIN"
+    },
+    "BBINFish": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBIN",
+      "platform": "BBINFish"
+    },
+    "BBINLottery": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBIN",
+      "platform": "BBINLottery"
+    },
+    "BBINSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBIN",
+      "platform": "BBINSport"
+    },
+    "BBINSport": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBIN",
+      "platform": "BG"
+    },
+    "BG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BG",
+      "platform": "AG"
+    },
+    "BGFish": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BG",
+      "platform": "BGFish"
+    },
+    "BGLottery": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BG",
+      "platform": "BGLottery"
+    },
+    "BGSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BG",
+      "platform": "BGSlot"
+    },
+    "FY": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "FY",
+      "platform": "FY"
+    },
+    "HG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "HG",
+      "platform": "HG"
+    },
+    "HGP": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "HGP",
+      "platform": "HGP"
+    },
+    "HGPLive": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "HGP",
+      "platform": "HGP"
+    },
+    "HGPSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "HGP",
+      "platform": "HGP"
+    },
+    "HUNTER": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "HUNTER"
+    },
+    "IM": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "IM",
+      "platform": "IM"
+    },
+    "IMSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "IM",
+      "platform": "IMSlot"
+    },
+    "KY": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "KY",
+      "platform": "KY"
+    },
+    "LC": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "LC",
+      "platform": "LC"
+    },
+    "LY": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "LY",
+      "platform": "LY"
+    },
+    "MG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "MG",
+      "platform": "MG"
+    },
+    "MGSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "MG",
+      "platform": "MGSlot"
+    },
+    "PG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "PG",
+      "platform": "PG"
+    },
+    "PTP": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "PTP",
+      "platform": "PTP"
+    },
+    "SABAH": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "SABAH",
+      "platform": "SABAH"
+    },
+    "SBTA": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "SBTA"
+    },
+    "VR": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "VR",
+      "platform": "VR"
+    },
+    "XIN": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "XIN"
+    },
+    "YOPLAY": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "AGIN",
+      "platform": "YOPLAY"
+    },
+    "DT": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "DT",
+      "platform": "DT"
+    },
+    "SB": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "SB",
+      "platform": "SB"
+    },
+    "LH": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "LH",
+      "platform": "LH"
+    },
+    "CR": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "CR",
+      "platform": "CR"
+    },
+    "BBN": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBN",
+      "platform": "BBN"
+    },
+    "BBNSlot": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBN",
+      "platform": "BBN"
+    },
+    "BBNFish": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBN",
+      "platform": "BBN"
+    },
+    "BBNLottery": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBN",
+      "platform": "BBN"
+    },
+    "BBNSport": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "BBN",
+      "platform": "BBN"
+    },
+    "OGP": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "OGP",
+      "platform": "OGP"
+    },
+    "OG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "OG",
+      "platform": "OG"
+    },
+    "CQ": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "CQ",
+      "platform": "CQ"
+    },
+    "TTG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "TTG",
+      "platform": "TTG"
+    },
+    "JDB": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "JDB",
+      "platform": "JDB"
+    },
+    "SSC": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "GFC",
+      "platform": "GFC"
+    },
+    "GFC": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "GFC",
+      "platform": "GFC"
+    },
+    "XGC": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "GFC",
+      "platform": "GFC"
+    },
+    "LMG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "LMG",
+      "platform": "LMG"
+    },
+    "CG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "CG",
+      "platform": "CG"
+    },
+    "DS": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "DS",
+      "platform": "DS"
+    },
+    "OBSport": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "OBSport",
+      "platform": "OBSport"
+    },
+    "OBG": {
+      "live": true,
+      "maintain": false,
+      "maintain_end": "",
+      "maintain_start": "",
+      "plat": "OBG",
+      "platform": "OBG"
+    }
+  }
+}

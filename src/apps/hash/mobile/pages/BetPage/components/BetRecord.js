@@ -1,0 +1,214 @@
+import React, { useEffect, useMemo, useState, useCallback } from 'react'
+import { CenterFlex, BetweenFlex, StartFlex, Text, Img } from 'components/El'
+import Icon from 'components/IconFont'
+import { CURRENCY_All_UNIT } from 'enum'
+import { useDispatch, useSelector } from 'react-redux'
+import {
+  fetchBets,
+  fetchBetToal,
+  fetchWebBets,
+  fetchWebBetTotal
+} from 'slices/hash'
+import { useTranslation } from 'react-i18next'
+import Title from './Title'
+import { navigate } from '@reach/router'
+import BetRecordItem from './BetRecordItem'
+import { timeList } from 'components/Filter'
+import CurrencyIcon from 'components/CurrencyIcon'
+import useStartBehavior from 'hooks/useStartBehavior'
+
+const BetRecord = ({ pageState, updateCount, leave, ...props }) => {
+  const { startLogin } = useStartBehavior()
+  const { t } = useTranslation()
+  const [data, setData] = useState([])
+  // 请求投注记录接口
+  const { address } = props
+  const { game_name, modelType = 'transfer', search_game } = pageState
+  const dispatch = useDispatch()
+  const recordActions = useMemo(
+    () => (modelType === 'transfer' ? fetchBets : fetchWebBets),
+    [modelType]
+  )
+  const [total, setTotal] = useState([])
+  const totalActions = useMemo(
+    () => (modelType === 'transfer' ? fetchBetToal : fetchWebBetTotal),
+    [modelType]
+  )
+
+  // 封装请求投注记录接口的函数
+  const fetchData = useCallback(() => {
+    const ac = recordActions({
+      filters: {
+        ...(address ? { address } : {}),
+        ...search_game
+      },
+      limit: 20
+    })
+    dispatch(ac)
+      .then(res => {
+        setData(res.data)
+      })
+      .catch(console.warn)
+
+    // 同时获取今日统计数据
+    const ac2 = totalActions({
+      filters: {
+        ...(address ? { address } : {}),
+        bet_time_dr: timeList[0].value,
+        ...search_game
+      }
+    })
+    dispatch(ac2)
+      .then(res => {
+        setTotal(res.data)
+      })
+      .catch(console.warn)
+
+    return ac.controller
+  }, [address, search_game, dispatch, recordActions, totalActions])
+
+  useEffect(() => {
+    const controller = fetchData()
+    if (controller) return () => controller.abort()
+  }, [fetchData, updateCount, leave])
+  const { isAuthenticated } = useSelector(state => state.user)
+  return (
+    <>
+      <BetweenFlex height="auto" mt="10px">
+        <Title title={t('投注记录')} />
+        <StartFlex
+          width="auto"
+          onClick={() => {
+            isAuthenticated
+              ? navigate(
+                  `/user/betRecord?betType=${modelType}&gameType=hash&game_name=${game_name}`
+                )
+              : startLogin()
+          }}
+        >
+          <Text fontSize="12px" color="active">
+            {t('更多')}
+          </Text>
+          <Icon
+            className={'icon-fanhui'}
+            color="#4080FF"
+            style={{
+              fontSize: '10px',
+              transform: 'rotate(180deg)',
+              marginLeft: '4px'
+            }}
+          />
+        </StartFlex>
+      </BetweenFlex>
+      <BetweenFlex
+        flexDirection="column"
+        mt="10px"
+        borderRadius="0 0 6px 6px"
+        style={{ overflow: 'hidden', boxShadow: '0 0 12px 0 #cfdff0' }}
+      >
+        <BetweenFlex bg="#d6e4ff" borderRadius="6px 6px 0 0" height="40px">
+          <Text width="15%" textAlign="center" fontSize="12px" color="#555">
+            {t('币种')}
+          </Text>
+          <Text width="25%" textAlign="center" fontSize="12px" color="#555">
+            {t('注数')}
+          </Text>
+          <Text width="30%" textAlign="center" fontSize="12px" color="#555">
+            {t('下注金额')}
+          </Text>
+          <Text width="30%" textAlign="center" fontSize="12px" color="#555">
+            {t('今日输赢')}
+          </Text>
+        </BetweenFlex>
+        {total?.map((s, i) => (
+          <BetweenFlex
+            height="24px"
+            key={i}
+            style={{
+              background: 'rgba(36, 179, 162, 0.08)'
+            }}
+          >
+            <CenterFlex width="15%">
+              <CurrencyIcon type={s.currency} width="14px" height="auto" />
+              <Text
+                ml="4px"
+                textAlign="center"
+                fontSize="12px"
+                lineHeight="20px"
+                fontWeight="bold"
+                color="#575e71"
+                width="40%"
+              >
+                {CURRENCY_All_UNIT[s.currency]}
+              </Text>
+            </CenterFlex>
+            <Text
+              width="25%"
+              textAlign="center"
+              fontSize="12px"
+              lineHeight="20px"
+              fontWeight="bold"
+              color="#575e71"
+            >
+              {s?.bet_num}
+            </Text>
+            <Text
+              width="30%"
+              textAlign="center"
+              fontSize="12px"
+              lineHeight="20px"
+              fontWeight="bold"
+              color="active"
+            >
+              {s?.bet_amount}
+            </Text>
+            <Text
+              width="30%"
+              textAlign="center"
+              fontSize="12px"
+              lineHeight="20px"
+              fontWeight="bold"
+              color={s?.net_amount > 0 ? '#24b3a2' : '#ff3636'}
+            >
+              {s?.net_amount}
+            </Text>
+          </BetweenFlex>
+        ))}
+
+        {data.map((item, index) => {
+          return (
+            <BetweenFlex
+              key={index}
+              height="auto"
+              padding="10px"
+              style={{
+                background: index % 2 === 0 ? '#f6f9fe' : '#ecf3ff',
+                borderRadius: index >= data.length - 1 ? '0 0 8px 8px' : '0'
+              }}
+            >
+              <BetRecordItem
+                item={item}
+                key={index}
+                modelType={modelType}
+                fetchData={fetchData}
+              />
+            </BetweenFlex>
+          )
+        })}
+        {data.length === 0 && (
+          <CenterFlex flexDirection="column" height="200px" bg="#fff">
+            <Img
+              src={require('assets/agent/noData.png')}
+              width="70px"
+              height="auto"
+            />
+            <Text color="#aab7cf" fontSize="12px" mt="10px">
+              暂无数据
+            </Text>
+          </CenterFlex>
+        )}
+      </BetweenFlex>
+    </>
+  )
+}
+export default BetRecord

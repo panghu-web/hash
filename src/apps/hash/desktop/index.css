@@ -1,0 +1,218 @@
+@import './assets/font/iconfont.css';
+
+html,
+body {
+  margin: 0 auto;
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  overflow: visible !important;
+}
+
+#root {
+  height: 100%;
+}
+
+input,
+button {
+  padding: 0;
+  border: none;
+  font: inherit;
+  color: inherit;
+  outline: none;
+  background-color: transparent;
+  /* show a hand cursor on hover; some argue that we
+  should keep the default arrow cursor for buttons */
+}
+
+button {
+  cursor: pointer;
+}
+input::placeholder {
+  font-size: 16px;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input::-webkit-input-safebox-button {
+  display: none;
+}
+
+.am-popover-arrow {
+  background: #fff !important;
+}
+
+/**
+* antd picker组件UI
+*/
+.am-toast-notice-content .am-toast-text {
+  padding: 0;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+.am-toast > span {
+  max-width: 100%;
+}
+.am-toast.am-toast-nomask .am-toast-notice{
+   transform: translate(0,0) !important;
+}
+.am-toast.am-toast-nomask{
+   top: 30%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+}
+.am-picker-popup {
+  box-shadow: 0px 0px 12px rgb(238 201 103 / 35%);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  overflow: hidden;
+}
+
+.am-picker-popup-header {
+  height: 40px;
+  border-radius: 10px 10px 0 0;
+  background: #fff !important;
+}
+
+.am-picker-popup-title {
+  color: #333 !important;
+  font-size: 14px !important;
+}
+
+.am-picker-popup-header-left {
+  color: #333 !important;
+  font-size: 12px !important;
+}
+
+.am-picker {
+  background: #fff !important;
+}
+
+.am-picker-popup-header-right {
+  color: #4080ff !important;
+  font-size: 12px !important;
+}
+
+.am-picker-popup,
+.am-picker-col-mask {
+  background: rgba(0, 0, 0, 0.2);
+  z-index: -1;
+}
+
+.am-picker-col-item {
+  color: #8e8e99 !important;
+  font-size: 12px !important;
+}
+
+.am-picker-col-item-selected {
+  background-color: #e1f1ff;
+  color: #4080ff !important;
+  font-size: 14px !important;
+}
+
+.slick-active {
+  z-index: 999;
+}
+
+.CircularProgressbar-text {
+  font-weight: bold;
+}
+
+.am-popover-inner {
+  box-shadow: 0 0 12px 0 #cfdff0;
+  padding: 0 10px;
+  border-radius: 6px;
+}
+
+.am-popover-arrow {
+  box-shadow: none;
+  width: 12px;
+  height: 12px;
+}
+
+.am-switch {
+  transform: scale(0.55);
+}
+
+.am-switch .checkbox:before {
+  background: #d9d9d9;
+}
+
+.reactSlider-horizontal {
+  width: 100%;
+  max-width: 800px;
+  height: 20px;
+}
+
+.reactSlider-horizontal .reactSlider-thumb {
+  background-color: #e1f1ff;
+  box-sizing: border-box;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+}
+
+.reactSlider-horizontal .reactSlider-thumb.active {
+  background-color: #e1f1ff;
+}
+
+.reactSlider-horizontal .reactSlider-track {
+  position: relative;
+  background: #4080ff;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.reactSlider-horizontal .reactSlider-track {
+  top: 7px;
+  height: 6px;
+}
+
+.reactSlider-horizontal .reactSlider-track.reactSlider-track-1 {
+  background: #dce5f5;
+}
+
+.reactSlider-horizontal .reactSlider-thumb {
+  top: 0;
+  width: 20px;
+  height: 20px;
+}
+
+/* 自定义 placeholder 样式 */
+.custom-input::placeholder {
+  color: #d9d9d9;
+  font-size: 14px;
+}
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.ant-tooltip-inner {
+  background-color: #575e71 !important;
+  color: white;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+.ant-tooltip-arrow {
+  border-top-color: #575e71 !important;
+}

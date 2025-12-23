@@ -1,0 +1,128 @@
+{
+  "swiper": {
+    "data": [
+      {
+        "username": "nana**hs",
+        "platform": "抢庄牛牛",
+        "title": "9900元"
+      },
+      {
+        "username": "kjo**sh",
+        "platform": "炸金牛",
+        "title": "8370元"
+      },
+      {
+        "username": "isu**po",
+        "platform": "二人麻将",
+        "title": "2100元"
+      },
+      {
+        "username": "aiguo*89",
+        "platform": "红包捕鱼",
+        "title": "1300元"
+      },
+      {
+        "username": "902**95",
+        "platform": "百万骰宝",
+        "title": "999元"
+      },
+      {
+        "username": "l*****v",
+        "title": "900元",
+        "platform": "炸金花"
+      },
+      {
+        "username": "**ndd",
+        "title": "500元",
+        "platform": "德州扑克"
+      },
+      {
+        "username": "m****d",
+        "title": "800元",
+        "platform": "三公"
+      },
+      {
+        "username": "i****f",
+        "title": "10000元",
+        "platform": "抢庄牌九"
+      },
+      {
+        "username": "g****f",
+        "title": "6400元",
+        "platform": "斗地主"
+      },
+      {
+        "username": "er**tyh",
+        "title": "4150元",
+        "platform": "炸金花"
+      },
+      {
+        "username": "**hbn",
+        "title": "1100元",
+        "platform": "德州扑克"
+      },
+      {
+        "username": "thy***yh",
+        "title": "3000元",
+        "platform": "三公"
+      },
+      {
+        "username": "rr**gh",
+        "title": "7000元",
+        "platform": "抢庄牌九"
+      },
+      {
+        "username": "nj7***79",
+        "title": "7400元",
+        "platform": "斗地主"
+      },
+      {
+        "username": "ujn**90",
+        "title": "9700元",
+        "platform": "炸金花"
+      },
+      {
+        "username": "*6yhn",
+        "title": "5600元",
+        "platform": "德州扑克"
+      },
+      {
+        "username": "5tg**4d",
+        "title": "2100元",
+        "platform": "三公"
+      },
+      {
+        "username": "imn4**6",
+        "title": "10000元",
+        "platform": "抢庄牌九"
+      },
+      {
+        "username": "w****5",
+        "title": "20010元",
+        "platform": "斗地主"
+      }
+    ]
+  },
+  "content": {
+    "data": [
+      "二十一点,ky_21d,600,KY,2597",
+      "百家乐,ky_bjl,910,KY,3698",
+      "德州扑克,ky_dzpk,620,KY,2215",
+      "斗地主,ky_ddz,610,KY,6652",
+      "二八杠,ky_ebg,720,KY,7985",
+      "极速炸金花,ky_jszjh,230,KY,6985",
+      "牌九,ky_pj,730,KY,3587",
+      "抢庄牛牛,ky_qznn,830,KY,4985",
+      "三公,ky_sg,860,KY,1985",
+      "十三水,ky_sss,630,KY,3365",
+      "通比牛牛,ky_tbnn,870,KY,1998",
+      "押庄龙虎,ky_yzlh,900,KY,4545",
+      "炸金花,ky_zjh,220,KY,2259",
+      "红包捕鱼,ky_hbby,510,KY,10245",
+      "百人骰宝,ky_brtb,1980,KY,6985",
+      "炸金牛,ky_zjn,1990,KY,4859",
+      "押宝抢庄牛牛,ky_ybqznn,1850,KY,5678",
+      "单挑牛牛,ky_dtnn,1810,KY,5421"
+    ]
+  }
+}

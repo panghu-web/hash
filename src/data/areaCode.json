@@ -1,0 +1,1970 @@
+[
+  {
+    "name": "Afghanistan",
+    "name_zh": "阿富汗",
+    "flag": "🇦🇫",
+    "code": "AF",
+    "dial_code": "+93",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Åland Islands",
+    "name_zh": "奥兰群岛",
+    "flag": "🇦🇽",
+    "code": "AX",
+    "dial_code": "+358",
+    "phone_regex": "^4\\d{7,8}$"
+  },
+  {
+    "name": "Albania",
+    "name_zh": "阿尔巴尼亚",
+    "flag": "🇦🇱",
+    "code": "AL",
+    "dial_code": "+355",
+    "phone_regex": "^6\\d{8}$"
+  },
+  {
+    "name": "Algeria",
+    "name_zh": "阿尔及利亚",
+    "flag": "🇩🇿",
+    "code": "DZ",
+    "dial_code": "+213",
+    "phone_regex": "^[567]\\d{8}$"
+  },
+  {
+    "name": "American Samoa",
+    "name_zh": "美属萨摩亚",
+    "flag": "🇦🇸",
+    "code": "AS",
+    "dial_code": "+1684",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Andorra",
+    "name_zh": "安道尔",
+    "flag": "🇦🇩",
+    "code": "AD",
+    "dial_code": "+376",
+    "phone_regex": "^[346]\\d{5}$"
+  },
+  {
+    "name": "Angola",
+    "name_zh": "安哥拉",
+    "flag": "🇦🇴",
+    "code": "AO",
+    "dial_code": "+244",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Anguilla",
+    "name_zh": "安圭拉",
+    "flag": "🇦🇮",
+    "code": "AI",
+    "dial_code": "+1264",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Antarctica",
+    "name_zh": "南极洲",
+    "flag": "🇦🇶",
+    "code": "AQ",
+    "dial_code": "+672",
+    "phone_regex": "^\\d{6}$"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "name_zh": "安提瓜和巴布达",
+    "flag": "🇦🇬",
+    "code": "AG",
+    "dial_code": "+1268",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Argentina",
+    "name_zh": "阿根廷",
+    "flag": "🇦🇷",
+    "code": "AR",
+    "dial_code": "+54",
+    "phone_regex": "^9\\d{8,10}$"
+  },
+  {
+    "name": "Armenia",
+    "name_zh": "亚美尼亚",
+    "flag": "🇦🇲",
+    "code": "AM",
+    "dial_code": "+374",
+    "phone_regex": "^[479]\\d{7}$"
+  },
+  {
+    "name": "Aruba",
+    "name_zh": "阿鲁巴",
+    "flag": "🇦🇼",
+    "code": "AW",
+    "dial_code": "+297",
+    "phone_regex": "^[569]\\d{6}$"
+  },
+  {
+    "name": "Australia",
+    "name_zh": "澳大利亚",
+    "flag": "🇦🇺",
+    "code": "AU",
+    "dial_code": "+61",
+    "phone_regex": "^4\\d{8}$"
+  },
+  {
+    "name": "Austria",
+    "name_zh": "奥地利",
+    "flag": "🇦🇹",
+    "code": "AT",
+    "dial_code": "+43",
+    "phone_regex": "^6\\d{8,13}$"
+  },
+  {
+    "name": "Azerbaijan",
+    "name_zh": "阿塞拜疆",
+    "flag": "🇦🇿",
+    "code": "AZ",
+    "dial_code": "+994",
+    "phone_regex": "^[45679]\\d{8}$"
+  },
+  {
+    "name": "Bahamas",
+    "name_zh": "巴哈马",
+    "flag": "🇧🇸",
+    "code": "BS",
+    "dial_code": "+1242",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Bahrain",
+    "name_zh": "巴林",
+    "flag": "🇧🇭",
+    "code": "BH",
+    "dial_code": "+973",
+    "phone_regex": "^[36]\\d{7}$"
+  },
+  {
+    "name": "Bangladesh",
+    "name_zh": "孟加拉国",
+    "flag": "🇧🇩",
+    "code": "BD",
+    "dial_code": "+880",
+    "phone_regex": "^1[3-9]\\d{8}$"
+  },
+  {
+    "name": "Barbados",
+    "name_zh": "巴巴多斯",
+    "flag": "🇧🇧",
+    "code": "BB",
+    "dial_code": "+1246",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Belarus",
+    "name_zh": "白俄罗斯",
+    "flag": "🇧🇾",
+    "code": "BY",
+    "dial_code": "+375",
+    "phone_regex": "^[2-4]\\d{8}$"
+  },
+  {
+    "name": "Belgium",
+    "name_zh": "比利时",
+    "flag": "🇧🇪",
+    "code": "BE",
+    "dial_code": "+32",
+    "phone_regex": "^4\\d{8}$"
+  },
+  {
+    "name": "Belize",
+    "name_zh": "伯利兹",
+    "flag": "🇧🇿",
+    "code": "BZ",
+    "dial_code": "+501",
+    "phone_regex": "^[67]\\d{6}$"
+  },
+  {
+    "name": "Benin",
+    "name_zh": "贝宁",
+    "flag": "🇧🇯",
+    "code": "BJ",
+    "dial_code": "+229",
+    "phone_regex": "^[569]\\d{7}$"
+  },
+  {
+    "name": "Bermuda",
+    "name_zh": "百慕大",
+    "flag": "🇧🇲",
+    "code": "BM",
+    "dial_code": "+1441",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Bhutan",
+    "name_zh": "不丹",
+    "flag": "🇧🇹",
+    "code": "BT",
+    "dial_code": "+975",
+    "phone_regex": "^[17]\\d{7}$"
+  },
+  {
+    "name": "Bolivia",
+    "name_zh": "玻利维亚",
+    "flag": "🇧🇴",
+    "code": "BO",
+    "dial_code": "+591",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "name_zh": "波斯尼亚和黑塞哥维那",
+    "flag": "🇧🇦",
+    "code": "BA",
+    "dial_code": "+387",
+    "phone_regex": "^6\\d{7,8}$"
+  },
+  {
+    "name": "Botswana",
+    "name_zh": "博茨瓦纳",
+    "flag": "🇧🇼",
+    "code": "BW",
+    "dial_code": "+267",
+    "phone_regex": "^7\\d{7}$"
+  },
+  {
+    "name": "Bouvet Island",
+    "name_zh": "布韦岛",
+    "flag": "🇧🇻",
+    "code": "BV",
+    "dial_code": "+47",
+    "phone_regex": "^[49]\\d{7}$"
+  },
+  {
+    "name": "Brazil",
+    "name_zh": "巴西",
+    "flag": "🇧🇷",
+    "code": "BR",
+    "dial_code": "+55",
+    "phone_regex": "^[1-9]\\d{10}$"
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "name_zh": "英属印度洋领地",
+    "flag": "🇮🇴",
+    "code": "IO",
+    "dial_code": "+246",
+    "phone_regex": "^\\d{7}$"
+  },
+  {
+    "name": "Brunei Darussalam",
+    "name_zh": "文莱",
+    "flag": "🇧🇳",
+    "code": "BN",
+    "dial_code": "+673",
+    "phone_regex": "^[78]\\d{6}$"
+  },
+  {
+    "name": "Bulgaria",
+    "name_zh": "保加利亚",
+    "flag": "🇧🇬",
+    "code": "BG",
+    "dial_code": "+359",
+    "phone_regex": "^[89]\\d{8}$"
+  },
+  {
+    "name": "Burkina Faso",
+    "name_zh": "布基纳法索",
+    "flag": "🇧🇫",
+    "code": "BF",
+    "dial_code": "+226",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Burundi",
+    "name_zh": "布隆迪",
+    "flag": "🇧🇮",
+    "code": "BI",
+    "dial_code": "+257",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Cambodia",
+    "name_zh": "柬埔寨",
+    "flag": "🇰🇭",
+    "code": "KH",
+    "dial_code": "+855",
+    "phone_regex": "^[1-9]\\d{7,8}$"
+  },
+  {
+    "name": "Cameroon",
+    "name_zh": "喀麦隆",
+    "flag": "🇨🇲",
+    "code": "CM",
+    "dial_code": "+237",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Canada",
+    "name_zh": "加拿大",
+    "flag": "🇨🇦",
+    "code": "CA",
+    "dial_code": "+1",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Cape Verde",
+    "name_zh": "佛得角",
+    "flag": "🇨🇻",
+    "code": "CV",
+    "dial_code": "+238",
+    "phone_regex": "^[59]\\d{6}$"
+  },
+  {
+    "name": "Cayman Islands",
+    "name_zh": "开曼群岛",
+    "flag": "🇰🇾",
+    "code": "KY",
+    "dial_code": "+1345",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Central African Republic",
+    "name_zh": "中非共和国",
+    "flag": "🇨🇫",
+    "code": "CF",
+    "dial_code": "+236",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Chad",
+    "name_zh": "乍得",
+    "flag": "🇹🇩",
+    "code": "TD",
+    "dial_code": "+235",
+    "phone_regex": "^[679]\\d{7}$"
+  },
+  {
+    "name": "Chile",
+    "name_zh": "智利",
+    "flag": "🇨🇱",
+    "code": "CL",
+    "dial_code": "+56",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "China",
+    "name_zh": "中国",
+    "flag": "🇨🇳",
+    "code": "CN",
+    "dial_code": "+86",
+    "phone_regex": "^1[3-9]\\d{9}$"
+  },
+  {
+    "name": "Christmas Island",
+    "name_zh": "圣诞岛",
+    "flag": "🇨🇽",
+    "code": "CX",
+    "dial_code": "+61",
+    "phone_regex": "^4\\d{8}$"
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "name_zh": "科科斯群岛",
+    "flag": "🇨🇨",
+    "code": "CC",
+    "dial_code": "+61",
+    "phone_regex": "^4\\d{8}$"
+  },
+  {
+    "name": "Colombia",
+    "name_zh": "哥伦比亚",
+    "flag": "🇨🇴",
+    "code": "CO",
+    "dial_code": "+57",
+    "phone_regex": "^3\\d{9}$"
+  },
+  {
+    "name": "Comoros",
+    "name_zh": "科摩罗",
+    "flag": "🇰🇲",
+    "code": "KM",
+    "dial_code": "+269",
+    "phone_regex": "^[37]\\d{6}$"
+  },
+  {
+    "name": "Congo",
+    "name_zh": "刚果",
+    "flag": "🇨🇬",
+    "code": "CG",
+    "dial_code": "+242",
+    "phone_regex": "^0[67]\\d{7}$"
+  },
+  {
+    "name": "Congo, The Democratic Republic of the Congo",
+    "name_zh": "刚果民主共和国",
+    "flag": "🇨🇩",
+    "code": "CD",
+    "dial_code": "+243",
+    "phone_regex": "^[89]\\d{8}$"
+  },
+  {
+    "name": "Cook Islands",
+    "name_zh": "库克群岛",
+    "flag": "🇨🇰",
+    "code": "CK",
+    "dial_code": "+682",
+    "phone_regex": "^[2-8]\\d{4}$"
+  },
+  {
+    "name": "Costa Rica",
+    "name_zh": "哥斯达黎加",
+    "flag": "🇨🇷",
+    "code": "CR",
+    "dial_code": "+506",
+    "phone_regex": "^[678]\\d{7}$"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "name_zh": "科特迪瓦",
+    "flag": "🇨🇮",
+    "code": "CI",
+    "dial_code": "+225",
+    "phone_regex": "^[05-9]\\d{7,8}$"
+  },
+  {
+    "name": "Croatia",
+    "name_zh": "克罗地亚",
+    "flag": "🇭🇷",
+    "code": "HR",
+    "dial_code": "+385",
+    "phone_regex": "^[9]\\d{8}$"
+  },
+  {
+    "name": "Cuba",
+    "name_zh": "古巴",
+    "flag": "🇨🇺",
+    "code": "CU",
+    "dial_code": "+53",
+    "phone_regex": "^5\\d{7}$"
+  },
+  {
+    "name": "Cyprus",
+    "name_zh": "塞浦路斯",
+    "flag": "🇨🇾",
+    "code": "CY",
+    "dial_code": "+357",
+    "phone_regex": "^9\\d{7}$"
+  },
+  {
+    "name": "Czech Republic",
+    "name_zh": "捷克共和国",
+    "flag": "🇨🇿",
+    "code": "CZ",
+    "dial_code": "+420",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Denmark",
+    "name_zh": "丹麦",
+    "flag": "🇩🇰",
+    "code": "DK",
+    "dial_code": "+45",
+    "phone_regex": "^[2-9]\\d{7}$"
+  },
+  {
+    "name": "Djibouti",
+    "name_zh": "吉布提",
+    "flag": "🇩🇯",
+    "code": "DJ",
+    "dial_code": "+253",
+    "phone_regex": "^77\\d{6}$"
+  },
+  {
+    "name": "Dominica",
+    "name_zh": "多米尼克",
+    "flag": "🇩🇲",
+    "code": "DM",
+    "dial_code": "+1767",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Dominican Republic",
+    "name_zh": "多米尼加共和国",
+    "flag": "🇩🇴",
+    "code": "DO",
+    "dial_code": "+1849",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Ecuador",
+    "name_zh": "厄瓜多尔",
+    "flag": "🇪🇨",
+    "code": "EC",
+    "dial_code": "+593",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Egypt",
+    "name_zh": "埃及",
+    "flag": "🇪🇬",
+    "code": "EG",
+    "dial_code": "+20",
+    "phone_regex": "^1[0-9]\\d{8}$"
+  },
+  {
+    "name": "El Salvador",
+    "name_zh": "萨尔瓦多",
+    "flag": "🇸🇻",
+    "code": "SV",
+    "dial_code": "+503",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "name_zh": "赤道几内亚",
+    "flag": "🇬🇶",
+    "code": "GQ",
+    "dial_code": "+240",
+    "phone_regex": "^[26]\\d{8}$"
+  },
+  {
+    "name": "Eritrea",
+    "name_zh": "厄立特里亚",
+    "flag": "🇪🇷",
+    "code": "ER",
+    "dial_code": "+291",
+    "phone_regex": "^[17]\\d{6}$"
+  },
+  {
+    "name": "Estonia",
+    "name_zh": "爱沙尼亚",
+    "flag": "🇪🇪",
+    "code": "EE",
+    "dial_code": "+372",
+    "phone_regex": "^[5-8]\\d{7}$"
+  },
+  {
+    "name": "Ethiopia",
+    "name_zh": "埃塞俄比亚",
+    "flag": "🇪🇹",
+    "code": "ET",
+    "dial_code": "+251",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Falkland Islands (Malvinas)",
+    "name_zh": "福克兰群岛",
+    "flag": "🇫🇰",
+    "code": "FK",
+    "dial_code": "+500",
+    "phone_regex": "^[2-7]\\d{4}$"
+  },
+  {
+    "name": "Faroe Islands",
+    "name_zh": "法罗群岛",
+    "flag": "🇫🇴",
+    "code": "FO",
+    "dial_code": "+298",
+    "phone_regex": "^[2-9]\\d{5}$"
+  },
+  {
+    "name": "Fiji",
+    "name_zh": "斐济",
+    "flag": "🇫🇯",
+    "code": "FJ",
+    "dial_code": "+679",
+    "phone_regex": "^[789]\\d{6}$"
+  },
+  {
+    "name": "Finland",
+    "name_zh": "芬兰",
+    "flag": "🇫🇮",
+    "code": "FI",
+    "dial_code": "+358",
+    "phone_regex": "^[45]\\d{8}$"
+  },
+  {
+    "name": "France",
+    "name_zh": "法国",
+    "flag": "🇫🇷",
+    "code": "FR",
+    "dial_code": "+33",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "French Guiana",
+    "name_zh": "法属圭亚那",
+    "flag": "🇬🇫",
+    "code": "GF",
+    "dial_code": "+594",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "French Polynesia",
+    "name_zh": "法属波利尼西亚",
+    "flag": "🇵🇫",
+    "code": "PF",
+    "dial_code": "+689",
+    "phone_regex": "^[89]\\d{7}$"
+  },
+  {
+    "name": "French Southern Territories",
+    "name_zh": "法属南部领地",
+    "flag": "🇹🇫",
+    "code": "TF",
+    "dial_code": "+262",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Gabon",
+    "name_zh": "加蓬",
+    "flag": "🇬🇦",
+    "code": "GA",
+    "dial_code": "+241",
+    "phone_regex": "^0[67]\\d{7}$"
+  },
+  {
+    "name": "Gambia",
+    "name_zh": "冈比亚",
+    "flag": "🇬🇲",
+    "code": "GM",
+    "dial_code": "+220",
+    "phone_regex": "^[2-9]\\d{6}$"
+  },
+  {
+    "name": "Georgia",
+    "name_zh": "格鲁吉亚",
+    "flag": "🇬🇪",
+    "code": "GE",
+    "dial_code": "+995",
+    "phone_regex": "^[57]\\d{8}$"
+  },
+  {
+    "name": "Germany",
+    "name_zh": "德国",
+    "flag": "🇩🇪",
+    "code": "DE",
+    "dial_code": "+49",
+    "phone_regex": "^1[5-7]\\d{8,9}$"
+  },
+  {
+    "name": "Ghana",
+    "name_zh": "加纳",
+    "flag": "🇬🇭",
+    "code": "GH",
+    "dial_code": "+233",
+    "phone_regex": "^[23]\\d{8}$"
+  },
+  {
+    "name": "Gibraltar",
+    "name_zh": "直布罗陀",
+    "flag": "🇬🇮",
+    "code": "GI",
+    "dial_code": "+350",
+    "phone_regex": "^[56]\\d{7}$"
+  },
+  {
+    "name": "Greece",
+    "name_zh": "希腊",
+    "flag": "🇬🇷",
+    "code": "GR",
+    "dial_code": "+30",
+    "phone_regex": "^[67]\\d{9}$"
+  },
+  {
+    "name": "Greenland",
+    "name_zh": "格陵兰",
+    "flag": "🇬🇱",
+    "code": "GL",
+    "dial_code": "+299",
+    "phone_regex": "^[2-9]\\d{5}$"
+  },
+  {
+    "name": "Grenada",
+    "name_zh": "格林纳达",
+    "flag": "🇬🇩",
+    "code": "GD",
+    "dial_code": "+1473",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Guadeloupe",
+    "name_zh": "瓜德罗普",
+    "flag": "🇬🇵",
+    "code": "GP",
+    "dial_code": "+590",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Guam",
+    "name_zh": "关岛",
+    "flag": "🇬🇺",
+    "code": "GU",
+    "dial_code": "+1671",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Guatemala",
+    "name_zh": "危地马拉",
+    "flag": "🇬🇹",
+    "code": "GT",
+    "dial_code": "+502",
+    "phone_regex": "^[3-5]\\d{7}$"
+  },
+  {
+    "name": "Guernsey",
+    "name_zh": "根西岛",
+    "flag": "🇬🇬",
+    "code": "GG",
+    "dial_code": "+44",
+    "phone_regex": "^7\\d{9}$"
+  },
+  {
+    "name": "Guinea",
+    "name_zh": "几内亚",
+    "flag": "🇬🇳",
+    "code": "GN",
+    "dial_code": "+224",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "name_zh": "几内亚比绍",
+    "flag": "🇬🇼",
+    "code": "GW",
+    "dial_code": "+245",
+    "phone_regex": "^[59]\\d{6}$"
+  },
+  {
+    "name": "Guyana",
+    "name_zh": "圭亚那",
+    "flag": "🇬🇾",
+    "code": "GY",
+    "dial_code": "+592",
+    "phone_regex": "^[67]\\d{6}$"
+  },
+  {
+    "name": "Haiti",
+    "name_zh": "海地",
+    "flag": "🇭🇹",
+    "code": "HT",
+    "dial_code": "+509",
+    "phone_regex": "^[34]\\d{7}$"
+  },
+  {
+    "name": "Heard Island and Mcdonald Islands",
+    "name_zh": "赫德岛和麦克唐纳群岛",
+    "flag": "🇭🇲",
+    "code": "HM",
+    "dial_code": "+672",
+    "phone_regex": "^\\d{6}$"
+  },
+  {
+    "name": "Holy See (Vatican City State)",
+    "name_zh": "梵蒂冈",
+    "flag": "🇻🇦",
+    "code": "VA",
+    "dial_code": "+379",
+    "phone_regex": "^[36]\\d{7}$"
+  },
+  {
+    "name": "Honduras",
+    "name_zh": "洪都拉斯",
+    "flag": "🇭🇳",
+    "code": "HN",
+    "dial_code": "+504",
+    "phone_regex": "^[79]\\d{7}$"
+  },
+  {
+    "name": "Hong Kong",
+    "name_zh": "中国香港",
+    "flag": "🇭🇰",
+    "code": "HK",
+    "dial_code": "+852",
+    "phone_regex": "^[5-9]\\d{7}$"
+  },
+  {
+    "name": "Hungary",
+    "name_zh": "匈牙利",
+    "flag": "🇭🇺",
+    "code": "HU",
+    "dial_code": "+36",
+    "phone_regex": "^[237]\\d{8}$"
+  },
+  {
+    "name": "Iceland",
+    "name_zh": "冰岛",
+    "flag": "🇮🇸",
+    "code": "IS",
+    "dial_code": "+354",
+    "phone_regex": "^[67]\\d{6}$"
+  },
+  {
+    "name": "India",
+    "name_zh": "印度",
+    "flag": "🇮🇳",
+    "code": "IN",
+    "dial_code": "+91",
+    "phone_regex": "^[6-9]\\d{9}$"
+  },
+  {
+    "name": "Indonesia",
+    "name_zh": "印度尼西亚",
+    "flag": "🇮🇩",
+    "code": "ID",
+    "dial_code": "+62",
+    "phone_regex": "^8\\d{8,11}$"
+  },
+  {
+    "name": "Iran",
+    "name_zh": "伊朗",
+    "flag": "🇮🇷",
+    "code": "IR",
+    "dial_code": "+98",
+    "phone_regex": "^9\\d{9}$"
+  },
+  {
+    "name": "Iraq",
+    "name_zh": "伊拉克",
+    "flag": "🇮🇶",
+    "code": "IQ",
+    "dial_code": "+964",
+    "phone_regex": "^7[5-9]\\d{8}$"
+  },
+  {
+    "name": "Ireland",
+    "name_zh": "爱尔兰",
+    "flag": "🇮🇪",
+    "code": "IE",
+    "dial_code": "+353",
+    "phone_regex": "^8[356]\\d{7}$"
+  },
+  {
+    "name": "Isle of Man",
+    "name_zh": "马恩岛",
+    "flag": "🇮🇲",
+    "code": "IM",
+    "dial_code": "+44",
+    "phone_regex": "^7\\d{9}$"
+  },
+  {
+    "name": "Israel",
+    "name_zh": "以色列",
+    "flag": "🇮🇱",
+    "code": "IL",
+    "dial_code": "+972",
+    "phone_regex": "^5[0-9]\\d{7}$"
+  },
+  {
+    "name": "Italy",
+    "name_zh": "意大利",
+    "flag": "🇮🇹",
+    "code": "IT",
+    "dial_code": "+39",
+    "phone_regex": "^3\\d{8,9}$"
+  },
+  {
+    "name": "Jamaica",
+    "name_zh": "牙买加",
+    "flag": "🇯🇲",
+    "code": "JM",
+    "dial_code": "+1876",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Japan",
+    "name_zh": "日本",
+    "flag": "🇯🇵",
+    "code": "JP",
+    "dial_code": "+81",
+    "phone_regex": "^[789]0\\d{8}$"
+  },
+  {
+    "name": "Jersey",
+    "name_zh": "泽西岛",
+    "flag": "🇯🇪",
+    "code": "JE",
+    "dial_code": "+44",
+    "phone_regex": "^7\\d{9}$"
+  },
+  {
+    "name": "Jordan",
+    "name_zh": "约旦",
+    "flag": "🇯🇴",
+    "code": "JO",
+    "dial_code": "+962",
+    "phone_regex": "^7[789]\\d{7}$"
+  },
+  {
+    "name": "Kazakhstan",
+    "name_zh": "哈萨克斯坦",
+    "flag": "🇰🇿",
+    "code": "KZ",
+    "dial_code": "+7",
+    "phone_regex": "^7\\d{9}$"
+  },
+  {
+    "name": "Kenya",
+    "name_zh": "肯尼亚",
+    "flag": "🇰🇪",
+    "code": "KE",
+    "dial_code": "+254",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Kiribati",
+    "name_zh": "基里巴斯",
+    "flag": "🇰🇮",
+    "code": "KI",
+    "dial_code": "+686",
+    "phone_regex": "^[234]\\d{4}$"
+  },
+  {
+    "name": "Korea, Democratic People's Republic of Korea",
+    "name_zh": "朝鲜",
+    "flag": "🇰🇵",
+    "code": "KP",
+    "dial_code": "+850",
+    "phone_regex": "^19\\d{7}$"
+  },
+  {
+    "name": "Korea, Republic of South Korea",
+    "name_zh": "韩国",
+    "flag": "🇰🇷",
+    "code": "KR",
+    "dial_code": "+82",
+    "phone_regex": "^1[0-9]\\d{8}$"
+  },
+  {
+    "name": "Kosovo",
+    "name_zh": "科索沃",
+    "flag": "🇽🇰",
+    "code": "XK",
+    "dial_code": "+383",
+    "phone_regex": "^[4-6]\\d{7}$"
+  },
+  {
+    "name": "Kuwait",
+    "name_zh": "科威特",
+    "flag": "🇰🇼",
+    "code": "KW",
+    "dial_code": "+965",
+    "phone_regex": "^[569]\\d{7}$"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "name_zh": "吉尔吉斯斯坦",
+    "flag": "🇰🇬",
+    "code": "KG",
+    "dial_code": "+996",
+    "phone_regex": "^[57]\\d{8}$"
+  },
+  {
+    "name": "Laos",
+    "name_zh": "老挝",
+    "flag": "🇱🇦",
+    "code": "LA",
+    "dial_code": "+856",
+    "phone_regex": "^20\\d{8}$"
+  },
+  {
+    "name": "Latvia",
+    "name_zh": "拉脱维亚",
+    "flag": "🇱🇻",
+    "code": "LV",
+    "dial_code": "+371",
+    "phone_regex": "^2\\d{7}$"
+  },
+  {
+    "name": "Lebanon",
+    "name_zh": "黎巴嫩",
+    "flag": "🇱🇧",
+    "code": "LB",
+    "dial_code": "+961",
+    "phone_regex": "^[37]\\d{7}$"
+  },
+  {
+    "name": "Lesotho",
+    "name_zh": "莱索托",
+    "flag": "🇱🇸",
+    "code": "LS",
+    "dial_code": "+266",
+    "phone_regex": "^[56]\\d{7}$"
+  },
+  {
+    "name": "Liberia",
+    "name_zh": "利比里亚",
+    "flag": "🇱🇷",
+    "code": "LR",
+    "dial_code": "+231",
+    "phone_regex": "^[4-9]\\d{7}$"
+  },
+  {
+    "name": "Libyan Arab Jamahiriya",
+    "name_zh": "利比亚",
+    "flag": "🇱🇾",
+    "code": "LY",
+    "dial_code": "+218",
+    "phone_regex": "^9[12]\\d{7}$"
+  },
+  {
+    "name": "Liechtenstein",
+    "name_zh": "列支敦士登",
+    "flag": "🇱🇮",
+    "code": "LI",
+    "dial_code": "+423",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Lithuania",
+    "name_zh": "立陶宛",
+    "flag": "🇱🇻",
+    "code": "LV",
+    "dial_code": "+371",
+    "phone_regex": "^6\\d{7}$"
+  },
+  {
+    "name": "Luxembourg",
+    "name_zh": "卢森堡",
+    "flag": "🇱🇺",
+    "code": "LU",
+    "dial_code": "+352",
+    "phone_regex": "^6\\d{8}$"
+  },
+  {
+    "name": "Macao",
+    "name_zh": "中国澳门",
+    "flag": "🇲🇴",
+    "code": "MO",
+    "dial_code": "+853",
+    "phone_regex": "^6\\d{7}$"
+  },
+  {
+    "name": "Macedonia",
+    "name_zh": "马其顿",
+    "flag": "🇲🇰",
+    "code": "MK",
+    "dial_code": "+389",
+    "phone_regex": "^7[02578]\\d{6}$"
+  },
+  {
+    "name": "Madagascar",
+    "name_zh": "马达加斯加",
+    "flag": "🇲🇬",
+    "code": "MG",
+    "dial_code": "+261",
+    "phone_regex": "^3[2-9]\\d{7}$"
+  },
+  {
+    "name": "Malawi",
+    "name_zh": "马拉维",
+    "flag": "🇲🇼",
+    "code": "MW",
+    "dial_code": "+265",
+    "phone_regex": "^[89]\\d{7}$"
+  },
+  {
+    "name": "Malaysia",
+    "name_zh": "马来西亚",
+    "flag": "🇲🇾",
+    "code": "MY",
+    "dial_code": "+60",
+    "phone_regex": "^1[0-9]\\d{7,8}$"
+  },
+  {
+    "name": "Maldives",
+    "name_zh": "马尔代夫",
+    "flag": "🇲🇻",
+    "code": "MV",
+    "dial_code": "+960",
+    "phone_regex": "^[79]\\d{6}$"
+  },
+  {
+    "name": "Mali",
+    "name_zh": "马里",
+    "flag": "🇲🇱",
+    "code": "ML",
+    "dial_code": "+223",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Malta",
+    "name_zh": "马耳他",
+    "flag": "🇲🇹",
+    "code": "MT",
+    "dial_code": "+356",
+    "phone_regex": "^[79]\\d{7}$"
+  },
+  {
+    "name": "Marshall Islands",
+    "name_zh": "马绍尔群岛",
+    "flag": "🇲🇭",
+    "code": "MH",
+    "dial_code": "+692",
+    "phone_regex": "^[2-9]\\d{6}$"
+  },
+  {
+    "name": "Martinique",
+    "name_zh": "马提尼克",
+    "flag": "🇲🇶",
+    "code": "MQ",
+    "dial_code": "+596",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Mauritania",
+    "name_zh": "毛里塔尼亚",
+    "flag": "🇲🇷",
+    "code": "MR",
+    "dial_code": "+222",
+    "phone_regex": "^[2-4]\\d{7}$"
+  },
+  {
+    "name": "Mauritius",
+    "name_zh": "毛里求斯",
+    "flag": "🇲🇺",
+    "code": "MU",
+    "dial_code": "+230",
+    "phone_regex": "^5\\d{7}$"
+  },
+  {
+    "name": "Mayotte",
+    "name_zh": "马约特",
+    "flag": "🇾🇹",
+    "code": "YT",
+    "dial_code": "+262",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Mexico",
+    "name_zh": "墨西哥",
+    "flag": "🇲🇽",
+    "code": "MX",
+    "dial_code": "+52",
+    "phone_regex": "^1[0-9]\\d{9}$"
+  },
+  {
+    "name": "Micronesia, Federated States of Micronesia",
+    "name_zh": "密克罗尼西亚联邦",
+    "flag": "🇫🇲",
+    "code": "FM",
+    "dial_code": "+691",
+    "phone_regex": "^[2-9]\\d{6}$"
+  },
+  {
+    "name": "Moldova",
+    "name_zh": "摩尔多瓦",
+    "flag": "🇲🇩",
+    "code": "MD",
+    "dial_code": "+373",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Monaco",
+    "name_zh": "摩纳哥",
+    "flag": "🇲🇨",
+    "code": "MC",
+    "dial_code": "+377",
+    "phone_regex": "^[46]\\d{8}$"
+  },
+  {
+    "name": "Mongolia",
+    "name_zh": "蒙古",
+    "flag": "🇲🇳",
+    "code": "MN",
+    "dial_code": "+976",
+    "phone_regex": "^[89]\\d{7}$"
+  },
+  {
+    "name": "Montenegro",
+    "name_zh": "黑山",
+    "flag": "🇲🇪",
+    "code": "ME",
+    "dial_code": "+382",
+    "phone_regex": "^6\\d{7}$"
+  },
+  {
+    "name": "Montserrat",
+    "name_zh": "蒙特塞拉特",
+    "flag": "🇲🇸",
+    "code": "MS",
+    "dial_code": "+1664",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Morocco",
+    "name_zh": "摩洛哥",
+    "flag": "🇲🇦",
+    "code": "MA",
+    "dial_code": "+212",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Mozambique",
+    "name_zh": "莫桑比克",
+    "flag": "🇲🇿",
+    "code": "MZ",
+    "dial_code": "+258",
+    "phone_regex": "^8[2-79]\\d{7}$"
+  },
+  {
+    "name": "Myanmar",
+    "name_zh": "缅甸",
+    "flag": "🇲🇲",
+    "code": "MM",
+    "dial_code": "+95",
+    "phone_regex": "^9\\d{8,9}$"
+  },
+  {
+    "name": "Namibia",
+    "name_zh": "纳米比亚",
+    "flag": "🇳🇦",
+    "code": "NA",
+    "dial_code": "+264",
+    "phone_regex": "^8[125]\\d{7}$"
+  },
+  {
+    "name": "Nauru",
+    "name_zh": "瑙鲁",
+    "flag": "🇳🇷",
+    "code": "NR",
+    "dial_code": "+674",
+    "phone_regex": "^[45]\\d{6}$"
+  },
+  {
+    "name": "Nepal",
+    "name_zh": "尼泊尔",
+    "flag": "🇳🇵",
+    "code": "NP",
+    "dial_code": "+977",
+    "phone_regex": "^9[78]\\d{8}$"
+  },
+  {
+    "name": "Netherlands",
+    "name_zh": "荷兰",
+    "flag": "🇳🇱",
+    "code": "NL",
+    "dial_code": "+31",
+    "phone_regex": "^6\\d{8}$"
+  },
+  {
+    "name": "Netherlands Antilles",
+    "name_zh": "荷属安的列斯",
+    "flag": "",
+    "code": "AN",
+    "dial_code": "+599",
+    "phone_regex": "^[49]\\d{6}$"
+  },
+  {
+    "name": "New Caledonia",
+    "name_zh": "新喀里多尼亚",
+    "flag": "🇳🇨",
+    "code": "NC",
+    "dial_code": "+687",
+    "phone_regex": "^[789]\\d{5}$"
+  },
+  {
+    "name": "New Zealand",
+    "name_zh": "新西兰",
+    "flag": "🇳🇿",
+    "code": "NZ",
+    "dial_code": "+64",
+    "phone_regex": "^2[0-9]\\d{7,8}$"
+  },
+  {
+    "name": "Nicaragua",
+    "name_zh": "尼加拉瓜",
+    "flag": "🇳🇮",
+    "code": "NI",
+    "dial_code": "+505",
+    "phone_regex": "^[578]\\d{7}$"
+  },
+  {
+    "name": "Niger",
+    "name_zh": "尼日尔",
+    "flag": "🇳🇪",
+    "code": "NE",
+    "dial_code": "+227",
+    "phone_regex": "^[679]\\d{7}$"
+  },
+  {
+    "name": "Nigeria",
+    "name_zh": "尼日利亚",
+    "flag": "🇳🇬",
+    "code": "NG",
+    "dial_code": "+234",
+    "phone_regex": "^[789]0\\d{8}$"
+  },
+  {
+    "name": "Niue",
+    "name_zh": "纽埃",
+    "flag": "🇳🇺",
+    "code": "NU",
+    "dial_code": "+683",
+    "phone_regex": "^[4]\\d{3}$"
+  },
+  {
+    "name": "Norfolk Island",
+    "name_zh": "诺福克岛",
+    "flag": "🇳🇫",
+    "code": "NF",
+    "dial_code": "+672",
+    "phone_regex": "^\\d{6}$"
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "name_zh": "北马里亚纳群岛",
+    "flag": "🇲🇵",
+    "code": "MP",
+    "dial_code": "+1670",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Norway",
+    "name_zh": "挪威",
+    "flag": "🇳🇴",
+    "code": "NO",
+    "dial_code": "+47",
+    "phone_regex": "^[49]\\d{7}$"
+  },
+  {
+    "name": "Oman",
+    "name_zh": "阿曼",
+    "flag": "🇴🇲",
+    "code": "OM",
+    "dial_code": "+968",
+    "phone_regex": "^[79]\\d{7}$"
+  },
+  {
+    "name": "Pakistan",
+    "name_zh": "巴基斯坦",
+    "flag": "🇵🇰",
+    "code": "PK",
+    "dial_code": "+92",
+    "phone_regex": "^3\\d{9}$"
+  },
+  {
+    "name": "Palau",
+    "name_zh": "帕劳",
+    "flag": "🇵🇼",
+    "code": "PW",
+    "dial_code": "+680",
+    "phone_regex": "^[2-8]\\d{6}$"
+  },
+  {
+    "name": "Palestinian Territory, Occupied",
+    "name_zh": "巴勒斯坦被占领土",
+    "flag": "🇵🇸",
+    "code": "PS",
+    "dial_code": "+970",
+    "phone_regex": "^5[69]\\d{7}$"
+  },
+  {
+    "name": "Panama",
+    "name_zh": "巴拿马",
+    "flag": "🇵🇦",
+    "code": "PA",
+    "dial_code": "+507",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Papua New Guinea",
+    "name_zh": "巴布亚新几内亚",
+    "flag": "🇵🇬",
+    "code": "PG",
+    "dial_code": "+675",
+    "phone_regex": "^[789]\\d{7}$"
+  },
+  {
+    "name": "Paraguay",
+    "name_zh": "巴拉圭",
+    "flag": "🇵🇾",
+    "code": "PY",
+    "dial_code": "+595",
+    "phone_regex": "^9[6-9]\\d{7}$"
+  },
+  {
+    "name": "Peru",
+    "name_zh": "秘鲁",
+    "flag": "🇵🇪",
+    "code": "PE",
+    "dial_code": "+51",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Philippines",
+    "name_zh": "菲律宾",
+    "flag": "🇵🇭",
+    "code": "PH",
+    "dial_code": "+63",
+    "phone_regex": "^9\\d{9}$"
+  },
+  {
+    "name": "Pitcairn",
+    "name_zh": "皮特凯恩群岛",
+    "flag": "🇵🇳",
+    "code": "PN",
+    "dial_code": "+64",
+    "phone_regex": "^2[0-9]\\d{7,8}$"
+  },
+  {
+    "name": "Poland",
+    "name_zh": "波兰",
+    "flag": "🇵🇱",
+    "code": "PL",
+    "dial_code": "+48",
+    "phone_regex": "^[5-9]\\d{8}$"
+  },
+  {
+    "name": "Portugal",
+    "name_zh": "葡萄牙",
+    "flag": "🇵🇹",
+    "code": "PT",
+    "dial_code": "+351",
+    "phone_regex": "^9[1236]\\d{7}$"
+  },
+  {
+    "name": "Puerto Rico",
+    "name_zh": "波多黎各",
+    "flag": "🇵🇷",
+    "code": "PR",
+    "dial_code": "+1939",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Qatar",
+    "name_zh": "卡塔尔",
+    "flag": "🇶🇦",
+    "code": "QA",
+    "dial_code": "+974",
+    "phone_regex": "^[3567]\\d{7}$"
+  },
+  {
+    "name": "Romania",
+    "name_zh": "罗马尼亚",
+    "flag": "🇷🇴",
+    "code": "RO",
+    "dial_code": "+40",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Russia",
+    "name_zh": "俄罗斯",
+    "flag": "🇷🇺",
+    "code": "RU",
+    "dial_code": "+7",
+    "phone_regex": "^9\\d{9}$"
+  },
+  {
+    "name": "Rwanda",
+    "name_zh": "卢旺达",
+    "flag": "🇷🇼",
+    "code": "RW",
+    "dial_code": "+250",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Reunion",
+    "name_zh": "留尼汪",
+    "flag": "🇷🇪",
+    "code": "RE",
+    "dial_code": "+262",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Saint Barthelemy",
+    "name_zh": "圣巴泰勒米",
+    "flag": "🇧🇱",
+    "code": "BL",
+    "dial_code": "+590",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Saint Helena, Ascension and Tristan Da Cunha",
+    "name_zh": "圣赫勒拿、阿森松和特里斯坦达库尼亚",
+    "flag": "🇸🇭",
+    "code": "SH",
+    "dial_code": "+290",
+    "phone_regex": "^[2-9]\\d{3}$"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "name_zh": "圣基茨和尼维斯",
+    "flag": "🇰🇳",
+    "code": "KN",
+    "dial_code": "+1869",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Saint Lucia",
+    "name_zh": "圣卢西亚",
+    "flag": "🇱🇨",
+    "code": "LC",
+    "dial_code": "+1758",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Saint Martin",
+    "name_zh": "圣马丁",
+    "flag": "🇲🇫",
+    "code": "MF",
+    "dial_code": "+590",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "name_zh": "圣皮埃尔和密克隆",
+    "flag": "🇵🇲",
+    "code": "PM",
+    "dial_code": "+508",
+    "phone_regex": "^[45]\\d{5}$"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "name_zh": "圣文森特和格林纳丁斯",
+    "flag": "🇻🇨",
+    "code": "VC",
+    "dial_code": "+1784",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Samoa",
+    "name_zh": "萨摩亚",
+    "flag": "🇼🇸",
+    "code": "WS",
+    "dial_code": "+685",
+    "phone_regex": "^[27]\\d{6}$"
+  },
+  {
+    "name": "San Marino",
+    "name_zh": "圣马力诺",
+    "flag": "🇸🇲",
+    "code": "SM",
+    "dial_code": "+378",
+    "phone_regex": "^[36]\\d{9}$"
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "name_zh": "圣多美和普林西比",
+    "flag": "🇸🇹",
+    "code": "ST",
+    "dial_code": "+239",
+    "phone_regex": "^[29]\\d{6}$"
+  },
+  {
+    "name": "Saudi Arabia",
+    "name_zh": "沙特阿拉伯",
+    "flag": "🇸🇦",
+    "code": "SA",
+    "dial_code": "+966",
+    "phone_regex": "^5\\d{8}$"
+  },
+  {
+    "name": "Senegal",
+    "name_zh": "塞内加尔",
+    "flag": "🇸🇳",
+    "code": "SN",
+    "dial_code": "+221",
+    "phone_regex": "^7[0678]\\d{7}$"
+  },
+  {
+    "name": "Serbia",
+    "name_zh": "塞尔维亚",
+    "flag": "🇷🇸",
+    "code": "RS",
+    "dial_code": "+381",
+    "phone_regex": "^6\\d{7,8}$"
+  },
+  {
+    "name": "Seychelles",
+    "name_zh": "塞舌尔",
+    "flag": "🇸🇨",
+    "code": "SC",
+    "dial_code": "+248",
+    "phone_regex": "^2[5-8]\\d{5}$"
+  },
+  {
+    "name": "Sierra Leone",
+    "name_zh": "塞拉利昂",
+    "flag": "🇸🇱",
+    "code": "SL",
+    "dial_code": "+232",
+    "phone_regex": "^[2379]\\d{7}$"
+  },
+  {
+    "name": "Singapore",
+    "name_zh": "新加坡",
+    "flag": "🇸🇬",
+    "code": "SG",
+    "dial_code": "+65",
+    "phone_regex": "^[89]\\d{7}$"
+  },
+  {
+    "name": "Slovakia",
+    "name_zh": "斯洛伐克",
+    "flag": "🇸🇰",
+    "code": "SK",
+    "dial_code": "+421",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Slovenia",
+    "name_zh": "斯洛文尼亚",
+    "flag": "🇸🇮",
+    "code": "SI",
+    "dial_code": "+386",
+    "phone_regex": "^[59]\\d{7}$"
+  },
+  {
+    "name": "Solomon Islands",
+    "name_zh": "所罗门群岛",
+    "flag": "🇸🇧",
+    "code": "SB",
+    "dial_code": "+677",
+    "phone_regex": "^[789]\\d{6}$"
+  },
+  {
+    "name": "Somalia",
+    "name_zh": "索马里",
+    "flag": "🇸🇴",
+    "code": "SO",
+    "dial_code": "+252",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "South Africa",
+    "name_zh": "南非",
+    "flag": "🇿🇦",
+    "code": "ZA",
+    "dial_code": "+27",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "South Sudan",
+    "name_zh": "南苏丹",
+    "flag": "🇸🇸",
+    "code": "SS",
+    "dial_code": "+211",
+    "phone_regex": "^9[12]\\d{7}$"
+  },
+  {
+    "name": "South Georgia and the South Sandwich Islands",
+    "name_zh": "南乔治亚和南桑威奇群岛",
+    "flag": "🇬🇸",
+    "code": "GS",
+    "dial_code": "+500",
+    "phone_regex": "^[2-7]\\d{4}$"
+  },
+  {
+    "name": "Spain",
+    "name_zh": "西班牙",
+    "flag": "🇪🇸",
+    "code": "ES",
+    "dial_code": "+34",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Sri Lanka",
+    "name_zh": "斯里兰卡",
+    "flag": "🇱🇰",
+    "code": "LK",
+    "dial_code": "+94",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Sudan",
+    "name_zh": "苏丹",
+    "flag": "🇸🇩",
+    "code": "SD",
+    "dial_code": "+249",
+    "phone_regex": "^9[0-9]\\d{7}$"
+  },
+  {
+    "name": "Suriname",
+    "name_zh": "苏里南",
+    "flag": "🇸🇷",
+    "code": "SR",
+    "dial_code": "+597",
+    "phone_regex": "^[678]\\d{6}$"
+  },
+  {
+    "name": "Svalbard and Jan Mayen",
+    "name_zh": "斯瓦尔巴和扬马延",
+    "flag": "🇸🇯",
+    "code": "SJ",
+    "dial_code": "+47",
+    "phone_regex": "^[49]\\d{7}$"
+  },
+  {
+    "name": "Swaziland",
+    "name_zh": "斯威士兰",
+    "flag": "🇸🇿",
+    "code": "SZ",
+    "dial_code": "+268",
+    "phone_regex": "^[67]\\d{7}$"
+  },
+  {
+    "name": "Sweden",
+    "name_zh": "瑞典",
+    "flag": "🇸🇪",
+    "code": "SE",
+    "dial_code": "+46",
+    "phone_regex": "^7[0-9]\\d{7}$"
+  },
+  {
+    "name": "Switzerland",
+    "name_zh": "瑞士",
+    "flag": "🇨🇭",
+    "code": "CH",
+    "dial_code": "+41",
+    "phone_regex": "^7[56789]\\d{7}$"
+  },
+  {
+    "name": "Syrian Arab Republic",
+    "name_zh": "叙利亚",
+    "flag": "🇸🇾",
+    "code": "SY",
+    "dial_code": "+963",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Taiwan",
+    "name_zh": "中国台湾",
+    "flag": "🇹🇼",
+    "code": "TW",
+    "dial_code": "+886",
+    "phone_regex": "^9\\d{8}$"
+  },
+  {
+    "name": "Tajikistan",
+    "name_zh": "塔吉克斯坦",
+    "flag": "🇹🇯",
+    "code": "TJ",
+    "dial_code": "+992",
+    "phone_regex": "^[39]\\d{8}$"
+  },
+  {
+    "name": "Tanzania, United Republic of Tanzania",
+    "flag": "🇹🇿",
+    "code": "TZ",
+    "dial_code": "+255",
+    "name_zh": "坦桑尼亚",
+    "phone_regex": "^[67]\\d{8}$"
+  },
+  {
+    "name": "Thailand",
+    "flag": "🇹🇭",
+    "code": "TH",
+    "dial_code": "+66",
+    "name_zh": "泰国",
+    "phone_regex": "^[689]\\d{8}$"
+  },
+  {
+    "name": "Timor-Leste",
+    "flag": "🇹🇱",
+    "code": "TL",
+    "dial_code": "+670",
+    "name_zh": "东帝汶",
+    "phone_regex": "^[78]\\d{7}$"
+  },
+  {
+    "name": "Togo",
+    "flag": "🇹🇬",
+    "code": "TG",
+    "dial_code": "+228",
+    "name_zh": "多哥",
+    "phone_regex": "^[79]\\d{7}$"
+  },
+  {
+    "name": "Tokelau",
+    "flag": "🇹🇰",
+    "code": "TK",
+    "dial_code": "+690",
+    "name_zh": "托克劳",
+    "phone_regex": "^[2-8]\\d{3}$"
+  },
+  {
+    "name": "Tonga",
+    "flag": "🇹🇴",
+    "code": "TO",
+    "dial_code": "+676",
+    "name_zh": "汤加",
+    "phone_regex": "^[789]\\d{6}$"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "flag": "🇹🇹",
+    "code": "TT",
+    "dial_code": "+1868",
+    "name_zh": "特立尼达和多巴哥",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Tunisia",
+    "flag": "🇹🇳",
+    "code": "TN",
+    "dial_code": "+216",
+    "name_zh": "突尼斯",
+    "phone_regex": "^[259]\\d{7}$"
+  },
+  {
+    "name": "Turkey",
+    "flag": "🇹🇷",
+    "code": "TR",
+    "dial_code": "+90",
+    "name_zh": "土耳其",
+    "phone_regex": "^5\\d{9}$"
+  },
+  {
+    "name": "Turkmenistan",
+    "flag": "🇹🇲",
+    "code": "TM",
+    "dial_code": "+993",
+    "name_zh": "土库曼斯坦",
+    "phone_regex": "^6\\d{7}$"
+  },
+  {
+    "name": "Turks and Caicos Islands",
+    "flag": "🇹🇨",
+    "code": "TC",
+    "dial_code": "+1649",
+    "name_zh": "特克斯和凯科斯群岛",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Tuvalu",
+    "flag": "🇹🇻",
+    "code": "TV",
+    "dial_code": "+688",
+    "name_zh": "图瓦卢",
+    "phone_regex": "^[29]\\d{4}$"
+  },
+  {
+    "name": "Uganda",
+    "flag": "🇺🇬",
+    "code": "UG",
+    "dial_code": "+256",
+    "name_zh": "乌干达",
+    "phone_regex": "^7\\d{8}$"
+  },
+  {
+    "name": "Ukraine",
+    "flag": "🇺🇦",
+    "code": "UA",
+    "dial_code": "+380",
+    "name_zh": "乌克兰",
+    "phone_regex": "^[679]\\d{8}$"
+  },
+  {
+    "name": "United Arab Emirates",
+    "flag": "🇦🇪",
+    "code": "AE",
+    "dial_code": "+971",
+    "name_zh": "阿联酋",
+    "phone_regex": "^5[024679]\\d{7}$"
+  },
+  {
+    "name": "United Kingdom",
+    "flag": "🇬🇧",
+    "code": "GB",
+    "dial_code": "+44",
+    "name_zh": "英国",
+    "phone_regex": "^7\\d{9}$"
+  },
+  {
+    "name": "United States",
+    "flag": "🇺🇸",
+    "code": "US",
+    "dial_code": "+1",
+    "name_zh": "美国",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Uruguay",
+    "flag": "🇺🇾",
+    "code": "UY",
+    "dial_code": "+598",
+    "name_zh": "乌拉圭",
+    "phone_regex": "^9[1-9]\\d{6}$"
+  },
+  {
+    "name": "Uzbekistan",
+    "flag": "🇺🇿",
+    "code": "UZ",
+    "dial_code": "+998",
+    "name_zh": "乌兹别克斯坦",
+    "phone_regex": "^[679]\\d{8}$"
+  },
+  {
+    "name": "Vanuatu",
+    "flag": "🇻🇺",
+    "code": "VU",
+    "dial_code": "+678",
+    "name_zh": "瓦努阿图",
+    "phone_regex": "^[57]\\d{6}$"
+  },
+  {
+    "name": "Venezuela",
+    "flag": "🇻🇪",
+    "code": "VE",
+    "dial_code": "+58",
+    "name_zh": "委内瑞拉",
+    "phone_regex": "^4\\d{9}$"
+  },
+  {
+    "name": "Vietnam",
+    "flag": "🇻🇳",
+    "code": "VN",
+    "dial_code": "+84",
+    "name_zh": "越南",
+    "phone_regex": "^[389]\\d{8}$"
+  },
+  {
+    "name": "Virgin Islands, British",
+    "flag": "🇻🇬",
+    "code": "VG",
+    "dial_code": "+1284",
+    "name_zh": "英属维尔京群岛",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Virgin Islands, U.S.",
+    "flag": "🇻🇮",
+    "code": "VI",
+    "dial_code": "+1340",
+    "name_zh": "美属维尔京群岛",
+    "phone_regex": "^[2-9]\\d{2}[2-9]\\d{2}\\d{4}$"
+  },
+  {
+    "name": "Wallis and Futuna",
+    "flag": "🇼🇫",
+    "code": "WF",
+    "dial_code": "+681",
+    "name_zh": "瓦利斯和富图纳",
+    "phone_regex": "^[78]\\d{5}$"
+  },
+  {
+    "name": "Yemen",
+    "flag": "🇾🇪",
+    "code": "YE",
+    "dial_code": "+967",
+    "name_zh": "也门",
+    "phone_regex": "^7[0137]\\d{7}$"
+  },
+  {
+    "name": "Zambia",
+    "flag": "🇿🇲",
+    "code": "ZM",
+    "dial_code": "+260",
+    "name_zh": "赞比亚",
+    "phone_regex": "^[79]\\d{8}$"
+  },
+  {
+    "name": "Zimbabwe",
+    "flag": "🇿🇼",
+    "code": "ZW",
+    "dial_code": "+263",
+    "name_zh": "津巴布韦",
+    "phone_regex": "^7[1378]\\d{7}$"
+  }
+]

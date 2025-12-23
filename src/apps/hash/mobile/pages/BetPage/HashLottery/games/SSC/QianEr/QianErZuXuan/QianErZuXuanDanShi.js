@@ -1,0 +1,67 @@
+import React, { useEffect } from 'react'
+import { GameLayout } from '../../../../components/GameLayoutCom'
+import BetInput from '../../../../components/BetInput'
+import BetPanel from '../../../../components/BetPanel'
+import GameIntroduceModal from '../../../../components/GameIntroduceModal'
+import useGamePrivateState from 'hooks/useGamePrivateState'
+import baseEnum from '../../../../baseEnum'
+
+const introduceOptions = [
+  {
+    title: '玩法',
+    describes: [
+      {
+        desc:
+          '手动输入一组2位数作为投注号码，所选的万位、千位的号码相同（顺序不限，不含对子号），即可中奖。'
+      }
+    ]
+  },
+  {
+    title: '中奖',
+    describes: [
+      {
+        desc:
+          '投注方案：5、8，开奖号码前二位：85或58（顺序不限，不含对子号），即中前二组选单式。'
+      }
+    ]
+  },
+  ...baseEnum.introduces
+]
+const betOptions = [
+  {
+    title: '组选单式',
+    list: []
+  }
+]
+
+export default props => {
+  const { publicState } = props
+  const privateState = useGamePrivateState({
+    publicState,
+    betOptions,
+    isSumValue: true
+  })
+  const { betList, setBetTotal } = privateState
+  const total = betList.reduce((p, c) => p + c.length, 0)
+  useEffect(() => {
+    setBetTotal(total)
+  }, [total, setBetTotal])
+  return (
+    <GameLayout>
+      <BetInput
+        privateState={privateState}
+        publicState={publicState}
+        sectionIndex={0}
+        singleBetLength={2}
+        isRepeatNumber={false}
+        isOrder={true}
+      />
+      <BetPanel {...props} privateState={privateState} />
+      <GameIntroduceModal
+        {...props}
+        privateState={privateState}
+        introduceOptions={introduceOptions}
+      />
+    </GameLayout>
+  )
+}

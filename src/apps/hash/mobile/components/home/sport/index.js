@@ -1,0 +1,46 @@
+/**
+ *
+ * 这里是体育组件
+ */
+
+import React from 'react'
+import styled from 'styled-components'
+import { FeatureTitle } from '../../Box'
+import { BetweenFlex } from '../../Flex'
+import { ShuSwiper } from '../../Swiper'
+import MatchSwiper from '../../MatchSwiper'
+import launchGame from 'hoc/launchGame'
+import SportData from '../../../data/home/sport.json'
+
+const TitleLayout = styled.div`
+  white-space: nowrap;
+  margin: 0 10px;
+`
+const ContentLayout = styled.div`
+  width: 100%;
+  height: 85%;
+`
+
+const Title = () => (
+  <TitleLayout>
+    <FeatureTitle font1="赛事" font2="提醒" />
+  </TitleLayout>
+)
+
+const GoGameItem = launchGame(MatchSwiper)
+
+const Content = () => {
+  return (
+    <ContentLayout>
+      <ShuSwiper data={SportData.top.data} Item={GoGameItem} />
+    </ContentLayout>
+  )
+}
+const Sport = () => (
+  <BetweenFlex height="60px">
+    <Title width="20%" />
+    <Content width="80%" />
+  </BetweenFlex>
+)
+
+export default Sport

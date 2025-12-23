@@ -1,0 +1,205 @@
+import React, { useMemo, useRef, useEffect } from 'react'
+import styled from 'styled-components'
+import {
+  Flex,
+  Text,
+  CenterFlex,
+  StartFlex,
+  AroundFlex,
+  BetweenFlex
+} from 'components/El'
+import Num from '../../components/Num'
+import { getNumCodeList } from 'utils/utils'
+
+const Layout = styled(Flex)`
+  position: relative;
+  height: auto;
+  flex-direction: column;
+  border-radius: 8px;
+`
+
+const Col = styled(CenterFlex)`
+  height: 40px;
+  border-bottom: 1px solid #e7eaf9;
+  border-right: 1px solid #e7eaf9;
+  font-size: 12px;
+  color: #6476a0;
+`
+
+function CanvasLineChart({ data }) {
+  const width = 100,
+    height = 40 * data.length
+  const canvasRef = useRef(null)
+  useEffect(() => {
+    const canvas = canvasRef.current
+    const ctx = canvas.getContext('2d')
+    ctx.clearRect(0, 0, width, height)
+    ctx.beginPath()
+    ctx.strokeStyle = '#fbd861'
+    ctx.lineWidth = 1
+    ctx.moveTo(data[0] * 30 + 20, 20)
+    data.forEach((value, index) => {
+      const x = data[index] * 30 + 20
+      const y = 40 * index + 20
+      ctx.lineTo(x, y)
+    })
+    ctx.stroke()
+  }, [data, width, height])
+
+  return (
+    <canvas
+      ref={canvasRef}
+      width={width}
+      height={height}
+      style={{
+        position: 'absolute',
+        top: 0,
+        left: 0
+      }}
+    />
+  )
+}
+
+const formatDragonAndTigerData = ({
+  lotteryDrawData,
+  trendChartModel,
+  trendField
+}) => {
+  const { numCode = [], fields = [] } = trendChartModel
+  return lotteryDrawData?.map((item, index) => {
+    const preNumCodes = getNumCodeList({
+      trendField,
+      block: item,
+      defaultFameNumCode: numCode
+    })
+    const activePreNumCodes = preNumCodes
+      .filter(s => s.active)
+      .map(s => Number(s.value))
+    const _now = {
+      origin: item,
+      preNumCodes,
+      activePreNumCodes,
+      fields
+    }
+    fields.forEach(item => {
+      const { label, numCode } = item
+      _now[label] = {
+        虎: activePreNumCodes[numCode[0]] < activePreNumCodes[numCode[1]],
+        龙: activePreNumCodes[numCode[0]] > activePreNumCodes[numCode[1]],
+        和: activePreNumCodes[numCode[0]] === activePreNumCodes[numCode[1]]
+      }
+    })
+    return _now
+  })
+}
+
+export default ({ lotteryDrawData, trendChartState, trendField }) => {
+  const { trendChartModel, showPolyline, showMissNumber } = trendChartState
+  const { fields } = trendChartModel
+  const data = useMemo(
+    () =>
+      formatDragonAndTigerData({
+        lotteryDrawData,
+        trendChartModel,
+        trendField
+      }) || [],
+    [lotteryDrawData, trendChartModel, trendField]
+  )
+  return (
+    <Layout>
+      <Flex
+        height="auto"
+        border="1px solid #E7EAF9"
+        borderRight="none"
+        borderBottom="none"
+        borderRadius="6px"
+        alignItems="flex-start"
+      >
+        <StartFlex height="auto" flexDirection="column" flex="1">
+          <Col>期数/开奖号码</Col>
+          {data.map((s, i) => {
+            return (
+              <Col key={i} flexDirection="column">
+                <Text fontSize="12px">{s.origin?.periods?.slice?.(-10)}</Text>
+                <AroundFlex height="auto">
+                  {s.preNumCodes.map((s, i) => (
+                    <Num
+                      content={s.value}
+                      active={s.active}
+                      key={i}
+                      style={{
+                        width: '18px',
+                        height: '18px',
+                        fontSize: '10px'
+                      }}
+                    />
+                  ))}
+                </AroundFlex>
+              </Col>
+            )
+          })}
+        </StartFlex>
+        <BetweenFlex width={`${fields.length * 100}px`} height="auto">
+          {fields.map((item, index) => {
+            return (
+              <StartFlex
+                key={index}
+                height="auto"
+                flexDirection="column"
+                width="100px"
+              >
+                <Col>{item.label}</Col>
+                <StartFlex
+                  style={{ position: 'relative' }}
+                  flexDirection="column"
+                  width="100px"
+                  height={`${40 * data.length}px`}
+                >
+                  {showPolyline && (
+                    <CanvasLineChart
+                      data={data.map((s, i) =>
+                        Object.keys(s[item.label]).findIndex(
+                          o => s[item.label]?.[o]
+                        )
+                      )}
+                    />
+                  )}
+                  {data.map((s, i) => {
+                    const _section = s[item.label]
+                    return (
+                      <Col key={i}>
+                        {Object.keys(_section).map((o, j) => {
+                          const active = _section[o]
+                          return (
+                            <CenterFlex key={j} width="30px">
+                              {active ? (
+                                <Num
+                                  content={o}
+                                  active={true}
+                                  key={i}
+                                  style={{
+                                    width: '20px',
+                                    height: '20px',
+                                    fontSize: '12px'
+                                  }}
+                                />
+                              ) : (
+                                <Text fontSize="12px">
+                                  {showMissNumber ? o : ''}
+                                </Text>
+                              )}
+                            </CenterFlex>
+                          )
+                        })}
+                      </Col>
+                    )
+                  })}
+                </StartFlex>
+              </StartFlex>
+            )
+          })}
+        </BetweenFlex>
+      </Flex>
+    </Layout>
+  )
+}

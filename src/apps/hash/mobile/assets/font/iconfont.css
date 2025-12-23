@@ -1,0 +1,177 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1653900630102') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-right:before {
+  content: "\e82d";
+}
+
+.icon-xuanze:before {
+  content: "\e854";
+}
+
+.icon-baobiao:before {
+  content: "\e855";
+}
+
+.icon-copy:before {
+  content: "\e82e";
+}
+
+.icon-anquankekao:before {
+  content: "\e82f";
+}
+
+.icon-gonglianjilu:before {
+  content: "\e830";
+}
+
+.icon-gonggao:before {
+  content: "\e831";
+}
+
+.icon-goumaixunibi:before {
+  content: "\e832";
+}
+
+.icon-aboutme:before {
+  content: "\e833";
+}
+
+.icon-USDT:before {
+  content: "\e834";
+}
+
+.icon-fanshuiguize:before {
+  content: "\e835";
+}
+
+.icon-TRX:before {
+  content: "\e836";
+}
+
+.icon-gongping:before {
+  content: "\e837";
+}
+
+.icon-guanbi:before {
+  content: "\e838";
+}
+
+.icon-jijiankuaisu:before {
+  content: "\e839";
+}
+
+.icon-mima:before {
+  content: "\e83a";
+}
+
+.icon-yanzhengma:before {
+  content: "\e83b";
+}
+
+.icon-huhuan:before {
+  content: "\e83c";
+}
+
+.icon-tanhao:before {
+  content: "\e83d";
+}
+
+.icon-yonghuming:before {
+  content: "\e83e";
+}
+
+.icon-qingchu:before {
+  content: "\e83f";
+}
+
+.icon-pingtaiheyuedizhi:before {
+  content: "\e840";
+}
+
+.icon-shouquanedu:before {
+  content: "\e841";
+}
+
+.icon-xiangyoutianchong:before {
+  content: "\e842";
+}
+
+.icon-lianjieqianbao:before {
+  content: "\e843";
+}
+
+.icon-touzhujilu:before {
+  content: "\e844";
+}
+
+.icon-shouye:before {
+  content: "\e845";
+}
+
+.icon-kefu:before {
+  content: "\e846";
+}
+
+.icon-tuichu:before {
+  content: "\e847";
+}
+
+.icon-zhuceqianbao:before {
+  content: "\e848";
+}
+
+.icon-tuijianvpn:before {
+  content: "\e849";
+}
+
+.icon-zhuanshukefu:before {
+  content: "\e84a";
+}
+
+.icon-hezuo:before {
+  content: "\e84b";
+}
+
+.icon-tuiguangrenshu:before {
+  content: "\e84c";
+}
+
+.icon-hezuo1:before {
+  content: "\e84d";
+}
+
+.icon-xingxing:before {
+  content: "\e84e";
+}
+
+.icon-xiaxianzhongjiang:before {
+  content: "\e84f";
+}
+
+.icon-xiaxiantouzhu:before {
+  content: "\e850";
+}
+
+.icon-a-240xianshikejian:before {
+  content: "\e851";
+}
+
+.icon-yincang:before {
+  content: "\e852";
+}
+
+.icon-youxiang:before {
+  content: "\e853";
+}
+
